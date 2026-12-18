@@ -115,8 +115,12 @@ body{background-color:var(--night);background-image:linear-gradient(#8ea5d00a 1p
 .signature,.note-small,.reason-note .handwritten,.letter-reveal .handwritten,.secret-message .handwritten,.final-signoff{font-family:"Pixelify Sans",sans-serif;font-style:normal;color:#627faa}
 .memories-section,.open-when-section{background:#19243e;border-top:3px solid #293754;border-bottom:3px solid #293754}
 .memory-card{transform:none;margin-top:0;background:#f5e9c9}
+.memory-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .memory-tilt,.memory-small{transform:none}
 .photo-placeholder{border:2px solid #293754;image-rendering:pixelated;background-size:32px 32px}
+.memory-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;image-rendering:auto}
+.memory-mirror{object-position:center 34%}
+.memory-smile{object-position:center 30%}
 .photo-night{background-image:linear-gradient(180deg,transparent 58%,#202e4c 58%),linear-gradient(90deg,transparent 28%,#ffe48b 28% 42%,transparent 42%),linear-gradient(180deg,#687eae,#323f70)}
 .photo-blue{background-image:linear-gradient(180deg,transparent 50%,#26395c 50%),linear-gradient(90deg,transparent 66%,#ffb6ad 66% 82%,transparent 82%),linear-gradient(180deg,#92c6d0,#416682)}
 .photo-paper{background-image:linear-gradient(180deg,transparent 52%,#657dab 52%),linear-gradient(90deg,transparent 18%,#ffe48b 18% 34%,transparent 34%),linear-gradient(180deg,#f0bdac,#b37b91)}
@@ -229,4 +233,8 @@ footer{border-top:3px solid #293754;color:#9eafc9;font:8px/1.8 "Press Start 2P",
   .gift-reveal p:last-child{font-size:15px}
   .final-envelope{padding:55px 25px}
   footer{font-size:7px;line-height:1.7}
+}
+@media(max-width:800px){
+  .memory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .memory-large{grid-column:span 2;max-width:90%;margin:0 auto}
 }
